@@ -4,6 +4,9 @@
   =====================================================================
   Runs entirely off the ESP32's own Access Point (no router needed).
 
+  NOTICE
+    This code was written manually and assembled from multiple sketches then formatted using Claude Sonnet 5.5.
+
   PORTS
     Port 80  -> AsyncWebServer + WebSocket "/ws"   (control)
     Port 81  -> native esp_http_server "/stream"   (MJPEG video)
