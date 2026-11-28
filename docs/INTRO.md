@@ -1,1 +1,1 @@
-![Car Showcase](media/CarShowcase.png)
+![Car Showcase](../media/CarShowcase.png)
