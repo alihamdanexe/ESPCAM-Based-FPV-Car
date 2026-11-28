@@ -31,7 +31,7 @@ Detailed documentation is split across dedicated Markdown files in this reposito
 * **Build guide**
 * **Components list**
 * **Wiring schematics**
-* **Code**
+* **Code** in the firmware folder
 * **Debugging** for common issues
 * **Media** with project photos and videos
 
