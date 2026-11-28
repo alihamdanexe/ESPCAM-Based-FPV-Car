@@ -12,7 +12,7 @@
     Port 81  -> native esp_http_server "/stream"   (MJPEG video)
 
   FILES (all three must sit in the same sketch folder)
-    - F1_CAR_Combined.ino  (this file: control + camera init)
+    - car.ino  (this file: control + camera init)
     - camera_stream.cpp    (MJPEG stream on port 81)
     - stream_server.h      (shared stream constants + prototype)
     - index_html.h         (controller page in PROGMEM)
@@ -85,8 +85,8 @@
 #define RAW_DEBUG 0
 
 // WiFi network the ESP32 creates (password 8+ chars, or "" for open).
-const char* AP_SSID     = "F1_CAR";
-const char* AP_PASSWORD = "racecar1";
+const char* AP_SSID     = "CAR";
+const char* AP_PASSWORD = "racecar1"; 
 
 // Steering servo angles (degrees). Tune these three to match your linkage.
 const int SERVO_CENTER    = 90;
