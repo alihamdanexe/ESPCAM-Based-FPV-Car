@@ -7,7 +7,7 @@ This guide walks you through building the **ESP32-CAM FPV RC Car** step by step,
 > - Full component & tool checklist: [01-parts-list.md](01-parts-list.md)
 > - Pin-by-pin wiring & circuit diagram: [03-wiring.md](03-wiring.md)
 > - Firmware setup, tuning & code walkthrough: [04-code-setup.md](04-code-setup.md)
-> - Unified issue & fix reference: [troubleshooting.md](troubleshooting.md)
+> - Unified issue & fix reference: [05-troubleshooting.md](05-troubleshooting.md)
 
 ---
 
