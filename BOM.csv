@@ -1,0 +1,17 @@
+Category,Part Name,Qty,Unit Price ($),Total Price ($),Supplier,Link,Notes
+Microcontrollers & Camera,ESP32-CAM Development Board,1,8.1,8.1,Electroslab,https://electroslab.com/products/esp32-cam?_pos=1&_sid=066c8b33c&_ss=r,Main Wi-Fi & camera controller
+Microcontrollers & Camera,OV2640 Wide Camera Module,1,8.0,8.0,EKT (Electronic & Kitch Trading),https://ekt1.com/en/item/461624,Wide-angle lens upgrade for FPV
+Power & Regulation,LiPo Battery 3S 30C 1800mAh,1,10.8,10.8,Electroslab,https://electroslab.com/products/lipo-battery-3s-30c-1800mah?_pos=1&_sid=c58ab1311&_ss=r,11.1V nominal main battery pack
+Power & Regulation,Listec B1205S-2W Isolated DC-DC Converter (9~18V to 5V 2W),1,9.5,9.5,EKT (Electronic & Kitch Trading),https://ekt1.com/en/item/220240,Galvanically isolated 5V logic supply
+Power & Regulation,MP1584EN DC-DC 3A Adjustable Step-Down Buck Converter,1,1.25,1.25,RobotPiShop,https://robotpishop.com/products/mp1584en-dc-dc-3a-adjustable-step-down-buck-converter-module?_pos=1&_psq=MP1584EN&_psid=ea265d6f1&_ss=e,Step-down converter for motors/servos
+Power & Regulation,XT90 Male Connector Plug,1,0.75,0.75,Electroslab,https://electroslab.com/products/xt90-male-connector-plug?_pos=1&_sid=9fda71bc4&_ss=r,Main battery power connector
+"Motors, Drivers & Cooling",Arduino TB6612FNG DC Motor Driver Module (1A),1,1.75,1.75,EKT (Electronic & Kitch Trading),https://ekt1.com/en/item/408293,Dual H-bridge motor driver
+"Motors, Drivers & Cooling",Servo Motor MG90 / MG90S (180 Degree),1,3.0,3.0,Electroslab,https://electroslab.com/products/mg90-mg90s-180-degree?_pos=1&_sid=c19dc6d36&_ss=r#gallery-1,Metal gear steering servo
+"Motors, Drivers & Cooling",3V DC Motor (DIY),1,2.0,2.0,Electroslab,https://electroslab.com/products/dc-motor?_pos=1&_sid=e5ca076f1&_ss=r,Drive motor
+"Motors, Drivers & Cooling","D03X-05TS3-02 Cooling Fan (3x3x1cm, 5V, 2-Wire)",1,2.0,2.0,EKT (Electronic & Kitch Trading),https://ekt1.com/en/item/254721,Active cooling for electronics
+Isolation & Passive Components,IC PC817-4 Quad Optocoupler,1,0.9,0.9,EKT (Electronic & Kitch Trading),https://ekt1.com/en/item/576124,Signal isolation between ESP32 and motor driver
+Isolation & Passive Components,"Passive Components Bundle (4x 6.8kΩ Resistors, 4x 220kΩ Resistors, 1000µF Cap, 470µF Cap, 100µF Cap, 4x 0.1µF Ceramic Caps)",1,3.0,3.0,Local Electronics Store,N/A (Purchased locally),"4x 6.8kΩ, 4x 220kΩ, 1x 1000µF, 1x 470µF, 1x 100µF, 4x 0.1µF"
+Prototyping & Connectors,12x18 cm Universal Double-Sided PCB Prototype Board,1,2.48,2.48,Electroslab,https://electroslab.com/products/12-18-cm-universal-pcb-prototype-board-double-side?_pos=1&_sid=9faf73081&_ss=r,Main carrier board
+Prototyping & Connectors,2.54mm Single Row Female 1x40 Pin Header Strip (Black),3,0.33,1.0,Electroslab,https://electroslab.com/products/2-54mm-single-row-female-1x40-pin-header-strip-black?_pos=4&_sid=53f00af0d&_ss=r,3 strips ($0.33 each = $1.00 total) for socketed modules
+Prototyping & Connectors,3.5mm 3-Pin Straight PCB Screw Terminal,1,0.3,0.3,Electroslab,https://electroslab.com/products/3-5mm-3pin-straight-pin-pcb-screw-terminal?_pos=1&_sid=8f7bd64b2&_ss=r,Power/motor wire connections
+Chassis & Mechanical,RC Toy Car Chassis,1,4.0,4.0,Local Store,N/A (Purchased locally),Donor vehicle body & drivetrain
